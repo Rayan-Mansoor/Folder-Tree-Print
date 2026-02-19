@@ -1,0 +1,25 @@
+{
+  "name": "folder-tree-print",
+  "version": "1.0.0",
+  "description": "Print a beautiful tree view of any folder structure. Great for LLM context, docs, and sharing project layouts.",
+  "main": "index.js",
+  "bin": {
+    "folder-tree-print": "index.js"
+  },
+  "keywords": [
+    "tree",
+    "folder",
+    "directory",
+    "structure",
+    "cli",
+    "llm",
+    "project-structure",
+    "code-context"
+  ],
+  "author": "Rayan Mansoor",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rayan-Mansoor/Folder-Tree-Print.git"
+  }
+}
